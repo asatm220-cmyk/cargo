@@ -1,4 +1,3 @@
-
 # cargo
 
 ## Gestion d'une base de données e-commerce
@@ -20,6 +19,16 @@ La base de données est nommée **cargo**, en référence au gestionnaire de paq
 ### Pourquoi le nom « cargo » ?
 
 Le nom **cargo** a été choisi par référence au gestionnaire de paquets du langage Rust. Ce choix permet de donner une identité au projet et d'éviter qu'il reste anonyme.
+
+### Objectif à long terme
+
+Le projet **cargo** a pour ambition de devenir une base de données complète écrite en **Rust**, réutilisable dans des applications web modernes grâce à l'écosystème Rust :
+
+- **Tokio** — moteur asynchrone pour les opérations non bloquantes
+- **Axum** — framework web pour exposer la base via une API HTTP
+- **SQLx** — accès SQL asynchrone, vérifié à la compilation
+
+À terme, la base **cargo** ne sera plus seulement un script SQL : elle deviendra un véritable composant Rust réutilisable, publiable et open source.
 
 ---
 
@@ -49,3 +58,12 @@ La base **cargo** contient 8 tables :
 - STOCK
 
 Le script complet est disponible dans le fichier `databas_ecargo.sql`.
+
+---
+
+## V. Démonstration des requêtes
+
+### 1. Vérification des clients
+
+```sql
+SELECT * FROM CLIENT;
